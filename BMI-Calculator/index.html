@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-weight-scale"></i> BMI Calculator</h1>
+            <p class="subtitle">Calculate your Body Mass Index</p>
+        </header>
+
+        <main>
+            <div class="calculator-card">
+                <div class="input-section">
+                    <div class="input-group">
+                        <label for="height">
+                            <i class="fas fa-ruler-vertical"></i> Height (cm)
+                        </label>
+                        <div class="input-with-unit">
+                            <input type="number" id="height" min="50" max="250" step="0.1" placeholder="e.g., 170">
+                            <span class="unit">cm</span>
+                        </div>
+                        <div class="range-container">
+                            <input type="range" id="height-slider" min="50" max="250" value="170">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="weight">
+                            <i class="fas fa-weight-hanging"></i> Weight (kg)
+                        </label>
+                        <div class="input-with-unit">
+                            <input type="number" id="weight" min="20" max="200" step="0.1" placeholder="e.g., 65">
+                            <span class="unit">kg</span>
+                        </div>
+                        <div class="range-container">
+                            <input type="range" id="weight-slider" min="20" max="200" value="65">
+                        </div>
+                    </div>
+
+                    <div class="button-group">
+                        <button id="calculate-btn" class="btn calculate">
+                            <i class="fas fa-calculator"></i> Calculate BMI
+                        </button>
+                        <button id="reset-btn" class="btn reset">
+                            <i class="fas fa-redo"></i> Reset
+                        </button>
+                    </div>
+                </div>
+
+                <div class="result-section">
+                    <h3><i class="fas fa-chart-line"></i> Your Result</h3>
+                    
+                    <div id="result-container" class="result-container">
+                        <div class="bmi-value-display">
+                            <div class="bmi-circle">
+                                <span id="bmi-value">--</span>
+                            </div>
+                            <div class="bmi-label">BMI</div>
+                        </div>
+
+                        <div id="bmi-category" class="bmi-category">
+                            <span class="category-text">Enter your details</span>
+                        </div>
+
+                        <div class="bmi-info">
+                            <p id="bmi-message">Please enter your height and weight to calculate your BMI.</p>
+                            
+                            <div class="bmi-scale">
+                                <div class="scale-item underweight">
+                                    <span>Underweight</span>
+                                    <span>&lt; 18.5</span>
+                                </div>
+                                <div class="scale-item normal">
+                                    <span>Normal</span>
+                                    <span>18.5 - 24.9</span>
+                                </div>
+                                <div class="scale-item overweight">
+                                    <span>Overweight</span>
+                                    <span>25 - 29.9</span>
+                                </div>
+                                <div class="scale-item obese">
+                                    <span>Obese</span>
+                                    <span>≥ 30</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="info-card">
+                    <h3><i class="fas fa-info-circle"></i> About BMI</h3>
+                    <p>Body Mass Index (BMI) is a measure of body fat based on your weight in relation to your height. It applies to most adults over 18 and is used to screen for weight categories.</p>
+                </div>
+                
+                <div class="info-card">
+                    <h3><i class="fas fa-lightbulb"></i> Interpretation</h3>
+                    <ul>
+                        <li><strong>Underweight:</strong> BMI less than 18.5</li>
+                        <li><strong>Normal weight:</strong> BMI 18.5 to 24.9</li>
+                        <li><strong>Overweight:</strong> BMI 25 to 29.9</li>
+                        <li><strong>Obese:</strong> BMI 30 or greater</li>
+                    </ul>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>BMI Calculator &copy; 2023 | Made with HTML, CSS & JavaScript</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
